@@ -1,62 +1,41 @@
-# Khas-Erdene Tsogtsaikhan
+<p>
+  <img src="./assets/infrastructure-header.svg" width="100%" alt="Khas-Erdene — AI infrastructure, evaluation, and agent systems" />
+</p>
 
-**Engineer & founder · UC Berkeley EECS**
+[Website](https://khaserdene.com) &nbsp; / &nbsp; [Benchmarks](https://www.primitivebench.com/bench/) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/khas-erdene-tsogtsaikhan/) &nbsp; / &nbsp; [Email](mailto:khaserdene_ts@berkeley.edu)
 
-I build AI infrastructure and products people use. I’m the **Co-Founder & CTO of Avel Aero**, the founder of **NutrioMN**, and an undergraduate researcher at **Berkeley AI Research (BAIR)**.
+I build the systems around models: **evaluation pipelines, durable agent workflows, and inference infrastructure**. My work spans LLM regression testing, tutoring evaluation, and the backend systems that turn model outputs into usable products.
 
-[Website](https://khaserdene.com) · [LinkedIn](https://www.linkedin.com/in/khas-erdene-tsogtsaikhan/) · [Email](mailto:khaserdene_ts@berkeley.edu)
+### What I work on
 
-## Selected work
+- **Evaluation** — structured-output correctness, tool calling, RAG grounding, versioned test suites, and regression checks in CI/CD.
+- **Agent execution** — durable workflows, auditable state, and human approval gates.
+- **Inference & compute** — multimodal pipelines, model routing, serving costs, distributed training, and multi-cloud GPU orchestration.
 
-### Avel Aero
-**Co-Founder & CTO · 2026–present**
+### Systems & experiments
 
-An LLM-agent orchestration platform for private aviation. I architect the durable execution, auditable state, and human approval gates that move charter inquiries toward decision-ready quotes.
+**[PrimitiveBench](https://www.primitivebench.com/)** &nbsp; `evals`
+<br>Vendor-neutral LLM evaluation with 75+ golden tests, automated benchmark pipelines, and versioned suites. Covers structured output, tool use, RAG grounding, and model regressions. [Explore the benchmarks →](https://www.primitivebench.com/bench/)
 
-- Raised **$125K**; selected for **Berkeley SkyDeck Batch 23 Pad-13** — 40 of 4,000 applicants.
-- Onboarded and technically managed **5 engineering interns**.
-- Supported **4 design partners**, including a paid pilot, and a **40+ operator pipeline**.
+**Avel Aero** &nbsp; `agent systems`
+<br>LLM-agent orchestration for private aviation. Durable execution, auditable workflow state, and human approvals take charter inquiries toward decision-ready quotes.
 
-### NutrioMN
-**Founder & CTO · February 2026–present**
+**LLM Tutors for All · BAIR** &nbsp; `research`
+<br>Simulated student–tutor conversations, one-shot prompting, and LLM-as-a-judge to evaluate tutoring quality, reliability, and pedagogical behavior.
 
-AI nutrition for Mongolian meals, using multimodal GPT models and structured food logging.
+**[NutrioMN](https://apps.apple.com/my/app/nutriomn/id6759483173)** &nbsp; `inference`
+<br>Multimodal food recognition and structured logging for Mongolian meals. Hybrid inference routing and model selection reduced serving costs by approximately 45% across a product that processed 700K+ AI requests.
 
-- Reached **#1 Health & Fitness** and **#2 overall** in Mongolia’s App Store, with **20K+ daily users at peak**.
-- Processed **700K+ AI requests** and reached **1M+ organic views**.
-- Reduced model-serving costs by approximately **45%** through hybrid inference routing and migration of eligible requests to GPT-4o-mini.
+### Open-source contributions
 
-[App Store](https://apps.apple.com/my/app/nutriomn/id6759483173)
+Contributed to **NVIDIA NeMo/AutoModel** and **[SkyPilot](https://github.com/skypilot-org/skypilot)**, supporting distributed LLM training and multi-cloud GPU orchestration.
 
-### PrimitiveBench
-**Co-Founder & AI Infrastructure Engineer · May 2026–present**
+Two merged SkyPilot security PRs addressed malformed cluster-owner IDs and exposed basic-auth passwords in CLI output, with ten targeted unit-test cases. [Read the credential-redaction PR →](https://github.com/skypilot-org/skypilot/pull/10286)
 
-A vendor-neutral LLM evaluation framework with **75+ golden tests** covering structured output, tool calling, RAG grounding, and CI/CD regression checks. Grew to **2 B2B customers and $5K MRR** through automated benchmark pipelines, versioned test suites, and model-quality reporting.
+### Tools I use
 
-[Website](https://www.primitivebench.com/) · [Benchmarks](https://www.primitivebench.com/bench/)
+`Python` `TypeScript` `SQL` `PyTorch` `FastAPI` `PostgreSQL` `Redis` `Docker` `AWS` `Cloudflare Workers`
 
-## Research & infrastructure
+---
 
-**Berkeley Artificial Intelligence Research (BAIR) — Undergraduate Researcher**  
-*August 2026–present*
-
-Working on **LLM Tutors for All** under Edwin Vargas: LLM-as-a-judge, one-shot prompting, and simulated student–tutor conversations to evaluate tutoring quality and model reliability. Contributing to an NSDI-oriented research manuscript **in preparation**.
-
-**NVIDIA — AI Infrastructure Researcher**  
-*June–November 2026*
-
-Merged contributions to NeMo/AutoModel and SkyPilot supporting distributed LLM training and multi-cloud GPU orchestration. Hardened SkyPilot through **2 merged security PRs** addressing malformed cluster-owner IDs and exposed basic-auth passwords, with **10 targeted unit-test cases**.
-
-[SkyPilot](https://github.com/skypilot-org/skypilot) · [Merged credential-redaction PR](https://github.com/skypilot-org/skypilot/pull/10286)
-
-## Also built
-
-**PM.ai — Claude Track Winner, Callbacks Hackathon 2026.** An AI project manager that converts unstructured briefs into scoped work plans, tasks, and milestones using Claude, structured generation, and project-context retrieval.
-
-## Background
-
-**B.S. Electrical Engineering & Computer Sciences, UC Berkeley — expected December 2027.**
-
-Python · TypeScript · JavaScript · SQL · C · FastAPI · React / Next.js · PostgreSQL · Supabase · Redis · PyTorch · Docker · AWS · Cloudflare Workers
-
-USACO Gold · 3× Hackathon Winner · World Mathematics Invitational Bronze Medal
+Working on evals, inference, or agent infrastructure? [Let’s compare notes.](mailto:khaserdene_ts@berkeley.edu)
