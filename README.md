@@ -1,109 +1,62 @@
-<p align="center">
-  <img src="./assets/banner.png" alt="Khas-Erdene Tsogtsaikhan — Berkeley EECS, AI Systems, LLMOps, Founder-Builder" width="100%" />
-</p>
+# Khas-Erdene Tsogtsaikhan
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=2500&pause=800&color=7DD3FC&center=true&vCenter=true&width=900&lines=Berkeley+EECS+%C2%B7+AI+Systems+Builder;LLMOps+%C2%B7+RAG+%C2%B7+Tool+Calling+%C2%B7+Structured+Outputs;Founder-Builder+shipping+products+outside+the+demo" alt="Technical focus" />
-</p>
+**Engineer & founder · UC Berkeley EECS**
 
-<p align="center">
-  <a href="https://github.com/Khas-Erdene-Tsogtsaikhan/Next.js-Developer-Portfolio-Starter-Code">
-    <img src="https://img.shields.io/badge/Portfolio-020617?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/khas-erdene-tsogtsaikhan/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:khaserdene_ts@berkeley.edu">
-    <img src="https://img.shields.io/badge/Email-172554?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/Khas-Erdene-Tsogtsaikhan">
-    <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
+I build AI infrastructure and products people use. I’m the **Co-Founder & CTO of Avel Aero**, the founder of **NutrioMN**, and an undergraduate researcher at **Berkeley AI Research (BAIR)**.
 
-## About
+[Website](https://khaserdene.com) · [LinkedIn](https://www.linkedin.com/in/khas-erdene-tsogtsaikhan/) · [Email](mailto:khaserdene_ts@berkeley.edu)
 
-I build production AI products and the systems that make them reliable: agentic workflows, RAG pipelines, tool-calling systems, structured outputs, backend APIs, multimodal products, and evaluation-aware deployment loops.
+## Selected work
 
-My work sits at the intersection of AI engineering, product execution, and startup operations. I like taking an ambiguous problem from brief → architecture → working product → measurable user outcome.
+### Avel Aero
+**Co-Founder & CTO · 2026–present**
 
-```text
-AI systems / LLMOps      Agent orchestration       RAG + tool calling
-Structured outputs       Evaluation workflows      Multimodal AI
-Python / TypeScript      FastAPI / Node.js          React / Next.js
-React Native             Supabase / Firebase        Product engineering
-```
+An LLM-agent orchestration platform for private aviation. I architect the durable execution, auditable state, and human approval gates that move charter inquiries toward decision-ready quotes.
 
-## Selected systems
+- Raised **$125K**; selected for **Berkeley SkyDeck Batch 23 Pad-13** — 40 of 4,000 applicants.
+- Onboarded and technically managed **5 engineering interns**.
+- Supported **4 design partners**, including a paid pilot, and a **40+ operator pipeline**.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://apps.apple.com/my/app/nutriomn/id6759483173">
-        <img src="./assets/nutriom.png" alt="NutrioMN" width="100%" />
-      </a>
-      <h3>NutrioMN</h3>
-      <p>
-        Multimodal AI nutrition product for Mongolian foods. Uses vision-language
-        recognition, structured calorie/macro outputs, validation-oriented backend
-        flows, and a mobile product loop designed for real users rather than a model demo.
-      </p>
-      <p><code>VLM</code> <code>structured outputs</code> <code>FastAPI</code> <code>Supabase</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://devpost.com/software/pm-ai">
-        <img src="./assets/pm-ai.png" alt="PM.ai" width="100%" />
-      </a>
-      <h3>PM.ai</h3>
-      <p>
-        Agentic project-management system that turns unstructured briefs into
-        validated tasks, roles, dependencies, and execution plans through coordinated
-        LLM agents and structured output contracts.
-      </p>
-      <p><code>multi-agent</code> <code>LLM workflows</code> <code>structured planning</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://devpost.com/software/neuronbook">
-        <img src="./assets/neuronbook.png" alt="NeuronBook" width="100%" />
-      </a>
-      <h3>NeuronBook</h3>
-      <p>
-        Document-grounded AI learning system that transforms PDFs into Socratic
-        tutoring, active-recall prompts, concept relationships, and personalized study
-        loops using retrieval-aware LLM interactions.
-      </p>
-      <p><code>RAG</code> <code>PDF grounding</code> <code>Socratic agent</code> <code>React</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://vaultcollection.org">
-        <img src="./assets/vault.png" alt="VAULT Collection OS" width="100%" />
-      </a>
-      <h3>VAULT Collection OS</h3>
-      <p>
-        Full-stack portfolio system for physical assets: valuation context, documents,
-        collection analytics, market lookup, scheduled data refreshes, and a premium
-        product interface.
-      </p>
-      <p><code>Next.js</code> <code>Supabase</code> <code>Meilisearch</code> <code>data workflows</code></p>
-    </td>
-  </tr>
-</table>
+### NutrioMN
+**Founder & CTO · February 2026–present**
 
-## Additional work
+AI nutrition for Mongolian meals, using multimodal GPT models and structured food logging.
 
-- **[CourseLynx](https://chromewebstore.google.com/detail/courselynx/jlkkmogoppoeklmphegjnapbahappopj?hl=en)** — AI-assisted course discovery and recommendation infrastructure with tool-driven retrieval, university data ingestion, and a Chrome extension workflow.
-- **[Google Ads Transparency Monitor](https://apify.com/opalescent_bird/google-ads-transparency-monitor)** — Apify-based competitor intelligence pipeline with delta detection, webhook alerts, scheduled data extraction, and LLM-ready outputs.
+- Reached **#1 Health & Fitness** and **#2 overall** in Mongolia’s App Store, with **20K+ daily users at peak**.
+- Processed **700K+ AI requests** and reached **1M+ organic views**.
+- Reduced model-serving costs by approximately **45%** through hybrid inference routing and migration of eligible requests to GPT-4o-mini.
 
-## Engineering approach
+[App Store](https://apps.apple.com/my/app/nutriomn/id6759483173)
 
-- Design the workflow and failure modes before polishing the model demo.
-- Use structured outputs and validation boundaries so AI behavior is inspectable.
-- Treat retrieval quality, tool correctness, tracing, latency, and product UX as one system.
-- Document architecture, ownership, tradeoffs, setup, and future improvements.
-- Build toward real usage: distribution, reliability, business constraints, and feedback loops.
+### PrimitiveBench
+**Co-Founder & AI Infrastructure Engineer · May 2026–present**
 
-## Open to
+A vendor-neutral LLM evaluation framework with **75+ golden tests** covering structured output, tool calling, RAG grounding, and CI/CD regression checks. Grew to **2 B2B customers and $5K MRR** through automated benchmark pipelines, versioned test suites, and model-quality reporting.
 
-AI systems, LLMOps, backend, full-stack product, and founder-engineer roles where I can ship reliable AI software with an ambitious team.
+[Website](https://www.primitivebench.com/) · [Benchmarks](https://www.primitivebench.com/bench/)
+
+## Research & infrastructure
+
+**Berkeley Artificial Intelligence Research (BAIR) — Undergraduate Researcher**  
+*August 2026–present*
+
+Working on **LLM Tutors for All** under Edwin Vargas: LLM-as-a-judge, one-shot prompting, and simulated student–tutor conversations to evaluate tutoring quality and model reliability. Contributing to an NSDI-oriented research manuscript **in preparation**.
+
+**NVIDIA — AI Infrastructure Researcher**  
+*June–November 2026*
+
+Merged contributions to NeMo/AutoModel and SkyPilot supporting distributed LLM training and multi-cloud GPU orchestration. Hardened SkyPilot through **2 merged security PRs** addressing malformed cluster-owner IDs and exposed basic-auth passwords, with **10 targeted unit-test cases**.
+
+[SkyPilot](https://github.com/skypilot-org/skypilot) · [Merged credential-redaction PR](https://github.com/skypilot-org/skypilot/pull/10286)
+
+## Also built
+
+**PM.ai — Claude Track Winner, Callbacks Hackathon 2026.** An AI project manager that converts unstructured briefs into scoped work plans, tasks, and milestones using Claude, structured generation, and project-context retrieval.
+
+## Background
+
+**B.S. Electrical Engineering & Computer Sciences, UC Berkeley — expected December 2027.**
+
+Python · TypeScript · JavaScript · SQL · C · FastAPI · React / Next.js · PostgreSQL · Supabase · Redis · PyTorch · Docker · AWS · Cloudflare Workers
+
+USACO Gold · 3× Hackathon Winner · World Mathematics Invitational Bronze Medal
