@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="title desc">
+  <title id="title">Khas-Erdene — AI infrastructure</title>
+  <desc id="desc">Evaluation, inference, and agent systems. A schematic connects inputs, models, and evaluations.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#45475a" opacity=".5"/></pattern>
+  </defs>
+  <rect width="960" height="300" rx="16" fill="#1e1e2e"/>
+  <rect x="570" y="1" width="389" height="298" rx="16" fill="url(#grid)"/>
+  <rect x="0" y="34" width="4" height="64" rx="2" fill="#89b4fa"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <text x="40" y="47" fill="#a6adc8" font-size="13" letter-spacing="2">KHAS-ERDENE / ENGINEERING</text>
+    <text x="40" y="112" fill="#cdd6f4" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="46" font-weight="650" letter-spacing="-1.5">AI infrastructure.</text>
+    <text x="40" y="154" fill="#a6e3a1" font-size="19">Build. Evaluate. Iterate.</text>
+    <text x="40" y="195" fill="#bac2de" font-size="14">Systems around models, from</text>
+    <text x="40" y="216" fill="#bac2de" font-size="14">execution to evaluation.</text>
+    <path d="M40 245H920" stroke="#45475a"/>
+    <text x="40" y="275" fill="#89b4fa" font-size="13">01 / EVALUATION</text>
+    <text x="316" y="275" fill="#94e2d5" font-size="13">02 / INFERENCE</text>
+    <text x="603" y="275" fill="#cba6f7" font-size="13">03 / AGENT SYSTEMS</text>
+    <g fill="#181825" stroke="#585b70">
+      <rect x="568" y="73" width="94" height="46" rx="8"/>
+      <rect x="702" y="73" width="94" height="46" rx="8"/>
+      <rect x="836" y="73" width="84" height="46" rx="8"/>
+    </g>
+    <g fill="none" stroke-width="1.5">
+      <path d="M662 96H696m-6-5 6 5-6 5" stroke="#89b4fa"/>
+      <path d="M796 96H830m-6-5 6 5-6 5" stroke="#94e2d5"/>
+      <path d="M878 125V179H615V125m-5 6 5-6 5 6" stroke="#cba6f7"/>
+    </g>
+    <g font-size="13" text-anchor="middle">
+      <text x="615" y="101" fill="#89b4fa">inputs</text>
+      <text x="749" y="101" fill="#94e2d5">models</text>
+      <text x="878" y="101" fill="#cba6f7">evals</text>
+      <rect x="686" y="166" width="126" height="26" rx="5" fill="#1e1e2e"/>
+      <text x="749" y="183" fill="#a6adc8" font-size="12">feedback loop</text>
+    </g>
+  </g>
+</svg>
